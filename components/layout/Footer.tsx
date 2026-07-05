@@ -86,7 +86,7 @@ export default function Footer() {
 
             <div className="flex items-center gap-3">
               <Phone size={18} className="text-green-400" />
-              +91 98765 43210
+              +91 99626 87086
             </div>
 
             <div className="flex items-center gap-3">
@@ -96,7 +96,7 @@ export default function Footer() {
 
             <div className="flex items-center gap-3">
               <MapPin size={18} className="text-green-400" />
-              Ramanathapuram
+              Madipakkam, Chennai
             </div>
 
           </div>
